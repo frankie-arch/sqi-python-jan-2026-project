@@ -1,0 +1,41 @@
+# Byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distributions and packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+bin/
+lib/
+include/
+
+# IDEs and editors
+.vscode/        # VS Code
+.idea/          # PyCharm
+*.swp           # Vim
+
+# Miscellaneous
+.DS_Store       # macOS files
+.coverage       # Coverage run files
+.tox/           # Tox environments
+.mypy_cache/    # Mypy cache
+.pytest_cache/  # Pytest cache
+
+# Specific to lock files (recommendation varies, generally include in version control for apps)
+# For libraries, you might ignore these:
+# Pipfile.lock
+# poetry.lock
+# uv.lock
